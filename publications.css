@@ -39,3 +39,7 @@ html[lang=ar] .reader-head h1{font:300 clamp(32px,4.6vw,58px)/1.5 var(--body)}
 .article-art img{display:block;width:100%;height:auto;border-radius:6px}
 .publication-signature{display:flex;justify-content:center;padding:32px 20px;background:#101713;border-top:1px solid #cdb98f40}
 .publication-signature img{display:block;width:42px;height:auto}
+.publication-viewer{width:min(1040px,94%);margin:0 auto 40px}
+.publication-viewer nav{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin-bottom:16px}
+.publication-viewer object{display:block;width:100%;height:78vh;background:#262a27;border:1px solid #cdb98f40}
+.pub-content .reader-author{margin:12px 0 18px}

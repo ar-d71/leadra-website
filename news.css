@@ -34,3 +34,8 @@ html[lang=ar] .news-teaser h3{font-family:inherit;font-size:clamp(19px,2.1vw,29p
 .news-dateline{display:inline-flex;align-items:center;gap:8px;vertical-align:middle}
 .news-dateline img{display:block;width:12px;height:16px;object-fit:contain}
 .news-dateline time{line-height:1.5}
+.post-photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-block:28px}
+.post-photos a{display:grid;align-items:center;background:#18201b;border-radius:10px;overflow:hidden}
+.post-photos img{display:block;width:100%;height:auto}
+.press-feature+.press-feature{margin-top:36px}
+@media(max-width:600px){.post-photos{grid-template-columns:1fr}}
