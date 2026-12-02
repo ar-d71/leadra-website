@@ -36,6 +36,14 @@ html[lang=ar] .news-teaser h3{font-family:inherit;font-size:clamp(19px,2.1vw,29p
 .news-dateline time{line-height:1.5}
 .post-photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-block:28px}
 .post-photos a{display:grid;align-items:center;background:#18201b;border-radius:10px;overflow:hidden}
-.post-photos img{display:block;width:100%;height:auto}
+/* Shared frame for editorial photographs, illustrations and gallery previews. */
+.editorial-image,.post-photos img,.press-image,.article-art img{
+  display:block;
+  width:100%;
+  height:auto;
+  aspect-ratio:16 / 9;
+  object-fit:contain;
+  background:#18201b;
+}
 .press-feature:has(+ .press-feature){padding-block-end:clamp(24px,3vw,36px)}
 @media(max-width:600px){.post-photos{grid-template-columns:1fr}}

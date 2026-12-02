@@ -36,7 +36,8 @@ html[lang=ar] .reader-head h1{font:300 clamp(32px,4.6vw,58px)/1.5 var(--body)}
 .reader-text ul{list-style:disc;padding-inline-start:1.5em;margin-block:1em}
 .reader-text li::marker{color:#80663b}
 .article-art{margin:clamp(28px,5vw,52px) 0}
-.article-art img{display:block;width:100%;height:auto;border-radius:6px}
+.article-art img,.reader-cover{border-radius:6px}
+.reader-cover{margin-block:24px 0}
 .publication-signature{display:flex;justify-content:center;padding:32px 20px;background:#101713;border-top:1px solid #cdb98f40}
 .publication-signature img{display:block;width:42px;height:auto}
 .publication-viewer{width:min(1040px,94%);margin:0 auto 40px}

@@ -260,6 +260,12 @@ no heatmaps. The one number that matters is enquiries received, and that arrives
 
 ---
 
+## Editorial image sizes
+
+Use the shared `.editorial-image` frame for article covers and inline editorial images. News gallery previews use the same 16:9 frame. Supply a 1600 × 900 master for new illustrations where possible. Preserve the whole image inside the frame and keep gallery links pointed at the full original. The frame scales to the available width on mobile.
+
+For each new article, provide a separate 1200 × 630 JPEG share card. Keep lettering and partner marks fully visible. Both language pages should include their own canonical URL, localized title and description, plus absolute HTTPS image URLs in the static Open Graph and Twitter Card metadata.
+
 ## 13. What is in this package
 
 ```
