@@ -1,8 +1,9 @@
 .library{background:#121a15;color:#eee9dd;padding-block:0 clamp(30px,5vw,65px)}
 .library summary{display:flex;align-items:center;gap:16px;cursor:pointer;list-style:none}
 .library summary::-webkit-details-marker{display:none}
-.pub-library>summary{border-block:1px solid #cdb98f45;padding-block:23px}
-.library .pub-library h2,html[lang=ar] .library .pub-library h2{font-size:clamp(24px,2.6vw,35px);font-weight:400;margin:0;line-height:1.4}
+.pub-library-heading{margin:0;border-block:1px solid #cdb98f45}
+.pub-library-heading a{display:flex;align-items:center;gap:16px;padding-block:23px}
+.library .pub-library-heading,html[lang=ar] .library .pub-library-heading{font-size:clamp(24px,2.6vw,35px);font-weight:400;margin:0;line-height:1.4}
 .library summary i{width:9px;height:9px;border-inline-end:1.5px solid #d3be98;border-bottom:1.5px solid #d3be98;transform:rotate(45deg);margin-inline-start:auto;margin-inline-end:5px}
 html[dir=rtl] .library summary i{transform:rotate(-45deg)}
 .library details[open]>summary i{rotate:180deg}
@@ -44,3 +45,8 @@ html[lang=ar] .reader-head h1{font:300 clamp(32px,4.6vw,58px)/1.5 var(--body)}
 .publication-viewer nav{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin-bottom:16px}
 .publication-viewer object{display:block;width:100%;height:78vh;background:#262a27;border:1px solid #cdb98f40}
 .pub-content .reader-author{margin:12px 0 18px}
+
+.publication-category{display:flex;align-items:center;gap:14px;margin:0;padding:18px 22px;color:#ddc79e}
+.publication-category img{width:36px;height:36px}
+.press-main .publication-category{font:inherit;font-size:20px}
+.pub-content .article-art{margin:0 0 20px}

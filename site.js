@@ -12,17 +12,8 @@
     let pending=[...document.querySelectorAll('.reveal')];
   function closeMenu(){nav.classList.remove('is-open');menu.setAttribute('aria-expanded','false');}
   menu.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')!=='true';menu.setAttribute('aria-expanded',String(open));nav.classList.toggle('is-open',open);});
-  const library = document.querySelector('#publications .pub-library');
-  function openLibraryFromHash() {
-    if (location.hash === '#publications') library.open = true;
-  }
-  openLibraryFromHash();
-  window.addEventListener('hashchange', openLibraryFromHash);
   nav.addEventListener('click', event => {
-    const link = event.target.closest('a');
-    if (!link) return;
-    if (link.hash === '#publications') library.open = true;
-    closeMenu();
+    if (event.target.closest('a')) closeMenu();
   });
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('is-open')){closeMenu();menu.focus();}});
   matchMedia('(min-width: 761px)').addEventListener('change',e=>{if(e.matches)closeMenu();});
